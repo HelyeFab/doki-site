@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dōki</title>
+  <meta name="description" content="Dōki: two-way folder sync between your devices and your own Google Drive.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Dōki <span>同期</span></h1>
+  <p class="lede">Two-way folder sync between your devices and your own Google Drive.</p>
+
+  <div class="card">
+    <p>Dōki keeps a folder on an Android phone or a Linux computer and a folder in your Google Drive in
+    step, in both directions. It is a personal app: it runs entirely on your own devices and talks
+    directly to Google Drive on your behalf. There is no Dōki server.</p>
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Syncs pairs of folders (a folder on your device ⇄ a folder in your Drive), always two-way.</li>
+    <li>Looks only at what changed since the last sync, using Google Drive's change feed and the
+      device's own file index, instead of re-reading every file.</li>
+    <li>Never deletes for good: files removed on one side go to the Google Drive trash or to a trash
+      folder on the device. When both sides changed a file, both versions are kept.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Your files never pass through anyone but you and Google. Read the
+    <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>Dōki is a personal project. Questions: <a href="https://github.com/HelyeFab/doki-site/issues">open an issue</a>.</footer>
+</main>
+</body>
+</html>
